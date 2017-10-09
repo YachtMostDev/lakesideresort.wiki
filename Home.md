@@ -11,3 +11,6 @@ Welcome to the lakesideresort wiki!
    6.1 kamers en gasten opnemen
    6.2 reservering kamers
    6.3 in,-uit checken
+7.Projectnaam: Saint Nicolai Lakeside Resort
+8. Boot word per minuut betaald -> afronden naar minuten
+9.
