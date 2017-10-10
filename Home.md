@@ -11,7 +11,7 @@ Welcome to the lakesideresort wiki!
    6.1 kamers en gasten opnemen
    6.2 reservering kamers
    6.3 in,-uit checken
-7.Projectnaam: Saint Nicolai Lakeside Resort
+7. Projectnaam: Saint Nicolai Lakeside Resort
 8. Boot word per minuut betaald -> afronden naar beneden
 9. Een boot kan langer als 1 dag gehuurd worden.
-10. Tripnummer start elke dag opnieuw met 1. wordt door het systeem gegenereerd
+10. Tripnummer start elke dag opnieuw met 1, wordt door het systeem gegenereerd
