@@ -30,6 +30,9 @@ Menu
 - de “overview” en “bookings” tabbladden zijn op hetzelfde moment actief
 - Laat vensters met elkaar communiceren als ze allebei openstaan (Leuk voor Nathan en z’n websockets)
 
+Backend
+- Haal repositories uit de controller map en plaats ze in een nieuwe repository map
+
 Voor volgende week:
 
 - Op woensdag om 16:00 training retrospective met Klaas.
